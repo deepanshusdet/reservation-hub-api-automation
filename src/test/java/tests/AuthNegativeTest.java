@@ -10,12 +10,13 @@ public class AuthNegativeTest extends BaseTest {
 
     @Test
     public void updateWithoutToken() {
-
+// for negative testing data 
+    	
         String body = """
                 {
                     "firstname": "Test",
                     "lastname": "User",
-                    "totalprice": 500,
+                    "totalprice": 5000,
                     "depositpaid": true,
                     "bookingdates": {
                         "checkin": "2026-10-05",
