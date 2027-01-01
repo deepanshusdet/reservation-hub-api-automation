@@ -35,7 +35,7 @@
 <a href="#"><span class="badge badge-primary"></span></a>
 </li>
 <li class="m-r-10">
-<a href="#"><span class="badge badge-primary">Oct 8, 2026 11:58:01 am</span></a>
+<a href="#"><span class="badge badge-primary">Dec 30, 2026 11:50:37 pm</span></a>
 </li>
 </ul>
 </div>
@@ -79,9 +79,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">createBooking</p>
+            <p class="name">updateWithInvalidToken</p>
             <p class="text-sm">
-              <span>11:58:01 am</span> / <span>00:00:03:014</span>
+              <span>23:50:37</span> / <span>00:00:04:203</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -89,10 +89,10 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">createBooking</h5>
-<span class='badge badge-success'>10.08.2026 11:58:01 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:04 am</span>
-<span class='badge badge-default'>00:00:03:014</span>
+<h5 class="test-status text-pass">updateWithInvalidToken</h5>
+<span class='badge badge-success'>12.30.2026 23:50:37</span>
+<span class='badge badge-danger'>12.30.2026 23:50:42</span>
+<span class='badge badge-default'>00:00:04:203</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -105,9 +105,1367 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:04 am</td>
+        <td>23:50:42</td>
         <td>
           <b>Request / Response Details</b><br>REQUEST
+PUT https://restful-booker.herokuapp.com/booking/1
+{
+    "firstname": "Test",
+    "lastname": "User",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    }
+}
+
+
+RESPONSE
+Status Code: 403
+Forbidden
+
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>23:50:42</td>
+        <td>
+          Assertions Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">updateWithoutToken</p>
+            <p class="text-sm">
+              <span>23:50:42</span> / <span>00:00:00:744</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">updateWithoutToken</h5>
+<span class='badge badge-success'>12.30.2026 23:50:42</span>
+<span class='badge badge-danger'>12.30.2026 23:50:42</span>
+<span class='badge badge-default'>00:00:00:744</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>23:50:42</td>
+        <td>
+          <b>Request / Response Details</b><br>REQUEST
+PUT https://restful-booker.herokuapp.com/booking/1
+{
+    "firstname": "Test",
+    "lastname": "User",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    }
+}
+
+
+RESPONSE
+Status Code: 403
+Forbidden
+
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>23:50:42</td>
+        <td>
+          Assertions Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">checkToken</p>
+            <p class="text-sm">
+              <span>23:50:42</span> / <span>00:00:01:958</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">checkToken</h5>
+<span class='badge badge-success'>12.30.2026 23:50:42</span>
+<span class='badge badge-danger'>12.30.2026 23:50:44</span>
+<span class='badge badge-default'>00:00:01:958</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>23:50:44</td>
+        <td>
+          <b>Request / Response Details</b><br>REQUEST
+POST https://restful-booker.herokuapp.com/auth
+{"username":"admin","password":"password123"}
+
+REQUEST
+POST https://restful-booker.herokuapp.com/auth
+{"username":"admin","password":"password123"}
+
+RESPONSE
+Status Code: 200
+{
+    "token": "***"
+}
+
+RESPONSE
+Status Code: 200
+{
+    "token": "***"
+}
+
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>23:50:44</td>
+        <td>
+          Assertions Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">createBookingWithCheckoutBeforeCheckin</p>
+            <p class="text-sm">
+              <span>23:50:44</span> / <span>00:00:00:712</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">createBookingWithCheckoutBeforeCheckin</h5>
+<span class='badge badge-success'>12.30.2026 23:50:44</span>
+<span class='badge badge-danger'>12.30.2026 23:50:45</span>
+<span class='badge badge-default'>00:00:00:712</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>23:50:45</td>
+        <td>
+          <b>Request / Response Details</b><br>REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-10",
+        "checkout": "2026-10-05"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-10",
+        "checkout": "2026-10-05"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-10",
+        "checkout": "2026-10-05"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5236,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": 500,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-10",
+            "checkout": "2026-10-05"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5236,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": 500,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-10",
+            "checkout": "2026-10-05"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5236,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": 500,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-10",
+            "checkout": "2026-10-05"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>23:50:45</td>
+        <td>
+          Assertions Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">createBookingWithEmptyPayload</p>
+            <p class="text-sm">
+              <span>23:50:45</span> / <span>00:00:00:808</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">createBookingWithEmptyPayload</h5>
+<span class='badge badge-success'>12.30.2026 23:50:45</span>
+<span class='badge badge-danger'>12.30.2026 23:50:46</span>
+<span class='badge badge-default'>00:00:00:808</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>23:50:46</td>
+        <td>
+          <b>Request / Response Details</b><br>REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{}
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{}
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{}
+
+RESPONSE
+Status Code: 500
+Internal Server Error
+
+RESPONSE
+Status Code: 500
+Internal Server Error
+
+RESPONSE
+Status Code: 500
+Internal Server Error
+
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>23:50:46</td>
+        <td>
+          Assertions Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="6"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">createBookingWithMalformedDate</p>
+            <p class="text-sm">
+              <span>23:50:46</span> / <span>00:00:00:744</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">createBookingWithMalformedDate</h5>
+<span class='badge badge-success'>12.30.2026 23:50:46</span>
+<span class='badge badge-danger'>12.30.2026 23:50:47</span>
+<span class='badge badge-default'>00:00:00:744</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>23:50:47</td>
+        <td>
+          <b>Request / Response Details</b><br>REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-99-99",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-99-99",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-99-99",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5250,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": 500,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "0NaN-aN-aN",
+            "checkout": "2026-10-10"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5250,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": 500,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "0NaN-aN-aN",
+            "checkout": "2026-10-10"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5250,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": 500,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "0NaN-aN-aN",
+            "checkout": "2026-10-10"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>23:50:47</td>
+        <td>
+          Assertions Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="7"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">createBookingWithNegativePrice</p>
+            <p class="text-sm">
+              <span>23:50:47</span> / <span>00:00:00:747</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">createBookingWithNegativePrice</h5>
+<span class='badge badge-success'>12.30.2026 23:50:47</span>
+<span class='badge badge-danger'>12.30.2026 23:50:47</span>
+<span class='badge badge-default'>00:00:00:747</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>23:50:47</td>
+        <td>
+          <b>Request / Response Details</b><br>REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": -500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": -500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": -500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5255,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": -500,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-05",
+            "checkout": "2026-10-10"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5255,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": -500,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-05",
+            "checkout": "2026-10-10"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5255,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": -500,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-05",
+            "checkout": "2026-10-10"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>23:50:47</td>
+        <td>
+          Assertions Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">createBookingWithWrongDataType</p>
+            <p class="text-sm">
+              <span>23:50:47</span> / <span>00:00:00:757</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">createBookingWithWrongDataType</h5>
+<span class='badge badge-success'>12.30.2026 23:50:47</span>
+<span class='badge badge-danger'>12.30.2026 23:50:48</span>
+<span class='badge badge-default'>00:00:00:757</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>23:50:48</td>
+        <td>
+          <b>Request / Response Details</b><br>REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": "five hundred",
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    }
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": "five hundred",
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    }
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": "five hundred",
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    }
+}
+
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5263,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": null,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-05",
+            "checkout": "2026-10-10"
+        }
+    }
+}
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5263,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": null,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-05",
+            "checkout": "2026-10-10"
+        }
+    }
+}
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5263,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": null,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-05",
+            "checkout": "2026-10-10"
+        }
+    }
+}
+
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>23:50:48</td>
+        <td>
+          Assertions Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="9"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">createBookingWithZeroPrice</p>
+            <p class="text-sm">
+              <span>23:50:48</span> / <span>00:00:00:734</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">createBookingWithZeroPrice</h5>
+<span class='badge badge-success'>12.30.2026 23:50:48</span>
+<span class='badge badge-danger'>12.30.2026 23:50:49</span>
+<span class='badge badge-default'>00:00:00:734</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>23:50:49</td>
+        <td>
+          <b>Request / Response Details</b><br>REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 0,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 0,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 0,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5273,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": 0,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-05",
+            "checkout": "2026-10-10"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5273,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": 0,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-05",
+            "checkout": "2026-10-10"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 5273,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": 0,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-05",
+            "checkout": "2026-10-10"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>23:50:49</td>
+        <td>
+          Assertions Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="10"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">createBookingWithoutFirstname</p>
+            <p class="text-sm">
+              <span>23:50:49</span> / <span>00:00:00:702</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">createBookingWithoutFirstname</h5>
+<span class='badge badge-success'>12.30.2026 23:50:49</span>
+<span class='badge badge-danger'>12.30.2026 23:50:50</span>
+<span class='badge badge-default'>00:00:00:702</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>23:50:50</td>
+        <td>
+          <b>Request / Response Details</b><br>REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+RESPONSE
+Status Code: 500
+Internal Server Error
+
+RESPONSE
+Status Code: 500
+Internal Server Error
+
+RESPONSE
+Status Code: 500
+Internal Server Error
+
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>23:50:50</td>
+        <td>
+          Assertions Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="11"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">deleteWithoutToken</p>
+            <p class="text-sm">
+              <span>23:50:50</span> / <span>00:00:00:701</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">deleteWithoutToken</h5>
+<span class='badge badge-success'>12.30.2026 23:50:50</span>
+<span class='badge badge-danger'>12.30.2026 23:50:50</span>
+<span class='badge badge-default'>00:00:00:701</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>23:50:50</td>
+        <td>
+          <b>Request / Response Details</b><br>REQUEST
+DELETE https://restful-booker.herokuapp.com/booking/1
+
+
+REQUEST
+DELETE https://restful-booker.herokuapp.com/booking/1
+
+
+REQUEST
+DELETE https://restful-booker.herokuapp.com/booking/1
+
+
+RESPONSE
+Status Code: 403
+Forbidden
+
+RESPONSE
+Status Code: 403
+Forbidden
+
+RESPONSE
+Status Code: 403
+Forbidden
+
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>23:50:50</td>
+        <td>
+          Assertions Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="12"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">getNonExistentBooking</p>
+            <p class="text-sm">
+              <span>23:50:50</span> / <span>00:00:00:738</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">getNonExistentBooking</h5>
+<span class='badge badge-success'>12.30.2026 23:50:50</span>
+<span class='badge badge-danger'>12.30.2026 23:50:51</span>
+<span class='badge badge-default'>00:00:00:738</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>23:50:51</td>
+        <td>
+          <b>Request / Response Details</b><br>REQUEST
+GET https://restful-booker.herokuapp.com/booking/999999
+
+
+REQUEST
+GET https://restful-booker.herokuapp.com/booking/999999
+
+
+REQUEST
+GET https://restful-booker.herokuapp.com/booking/999999
+
+
+RESPONSE
+Status Code: 404
+Not Found
+
+RESPONSE
+Status Code: 404
+Not Found
+
+RESPONSE
+Status Code: 404
+Not Found
+
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>23:50:51</td>
+        <td>
+          Assertions Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="13"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">patchWithoutToken</p>
+            <p class="text-sm">
+              <span>23:50:51</span> / <span>00:00:00:695</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">patchWithoutToken</h5>
+<span class='badge badge-success'>12.30.2026 23:50:51</span>
+<span class='badge badge-danger'>12.30.2026 23:50:52</span>
+<span class='badge badge-default'>00:00:00:695</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>23:50:52</td>
+        <td>
+          <b>Request / Response Details</b><br>REQUEST
+PATCH https://restful-booker.herokuapp.com/booking/1
+{
+    "firstname": "Test"
+}
+
+
+REQUEST
+PATCH https://restful-booker.herokuapp.com/booking/1
+{
+    "firstname": "Test"
+}
+
+
+REQUEST
+PATCH https://restful-booker.herokuapp.com/booking/1
+{
+    "firstname": "Test"
+}
+
+
+RESPONSE
+Status Code: 403
+Forbidden
+
+RESPONSE
+Status Code: 403
+Forbidden
+
+RESPONSE
+Status Code: 403
+Forbidden
+
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>23:50:52</td>
+        <td>
+          Assertions Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="14"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">createBooking</p>
+            <p class="text-sm">
+              <span>23:50:52</span> / <span>00:00:07:292</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">createBooking</h5>
+<span class='badge badge-success'>12.30.2026 23:50:52</span>
+<span class='badge badge-danger'>12.30.2026 23:50:59</span>
+<span class='badge badge-default'>00:00:07:292</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>23:50:59</td>
+        <td>
+          <b>Request / Response Details</b><br>REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+REQUEST
+POST https://restful-booker.herokuapp.com/booking
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+
+REQUEST
 POST https://restful-booker.herokuapp.com/booking
 {
     "firstname": "Deepanshu",
@@ -125,7 +1483,58 @@ POST https://restful-booker.herokuapp.com/booking
 RESPONSE
 Status Code: 200
 {
-    "bookingid": 3662,
+    "bookingid": 18,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": 500,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-05",
+            "checkout": "2026-10-10"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 18,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": 500,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-05",
+            "checkout": "2026-10-10"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 18,
+    "booking": {
+        "firstname": "Deepanshu",
+        "lastname": "Sharma",
+        "totalprice": 500,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-10-05",
+            "checkout": "2026-10-10"
+        },
+        "additionalneeds": "Breakfast"
+    }
+}
+
+RESPONSE
+Status Code: 200
+{
+    "bookingid": 18,
     "booking": {
         "firstname": "Deepanshu",
         "lastname": "Sharma",
@@ -144,7 +1553,7 @@ Status Code: 200
       </tr>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:04 am</td>
+        <td>23:50:59</td>
         <td>
           Assertions Passed
         </td>
@@ -154,14 +1563,14 @@ Status Code: 200
 </div>
           </div>
         </li>
-        <li class="test-item"  status="pass" test-id="2"
+        <li class="test-item"  status="pass" test-id="15"
           author=""
           tag=""
           device="">
           <div class="test-detail">
             <p class="name">getBooking</p>
             <p class="text-sm">
-              <span>11:58:04 am</span> / <span>00:00:00:767</span>
+              <span>23:50:59</span> / <span>00:00:00:789</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -170,10 +1579,10 @@ Status Code: 200
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-pass">getBooking</h5>
-<span class='badge badge-success'>10.08.2026 11:58:04 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:05 am</span>
-<span class='badge badge-default'>00:00:00:767</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span class='badge badge-success'>12.30.2026 23:50:59</span>
+<span class='badge badge-danger'>12.30.2026 23:51:00</span>
+<span class='badge badge-default'>00:00:00:789</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
 <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
@@ -185,11 +1594,65 @@ Status Code: 200
   <tbody>
       <tr class="event-row">
         <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:05 am</td>
+        <td>23:51:00</td>
         <td>
           <b>Request / Response Details</b><br>REQUEST
-GET https://restful-booker.herokuapp.com/booking/3662
+GET https://restful-booker.herokuapp.com/booking/18
 
+
+REQUEST
+GET https://restful-booker.herokuapp.com/booking/18
+
+
+REQUEST
+GET https://restful-booker.herokuapp.com/booking/18
+
+
+REQUEST
+GET https://restful-booker.herokuapp.com/booking/18
+
+
+RESPONSE
+Status Code: 200
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+RESPONSE
+Status Code: 200
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+RESPONSE
+Status Code: 200
+{
+    "firstname": "Deepanshu",
+    "lastname": "Sharma",
+    "totalprice": 500,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-05",
+        "checkout": "2026-10-10"
+    },
+    "additionalneeds": "Breakfast"
+}
 
 RESPONSE
 Status Code: 200
@@ -210,7 +1673,7 @@ Status Code: 200
       </tr>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:05 am</td>
+        <td>23:51:00</td>
         <td>
           Assertions Passed
         </td>
@@ -220,14 +1683,14 @@ Status Code: 200
 </div>
           </div>
         </li>
-        <li class="test-item"  status="pass" test-id="3"
+        <li class="test-item"  status="pass" test-id="16"
           author=""
           tag=""
           device="">
           <div class="test-detail">
             <p class="name">updateBooking</p>
             <p class="text-sm">
-              <span>11:58:05 am</span> / <span>00:00:01:430</span>
+              <span>23:51:00</span> / <span>00:00:01:469</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -236,10 +1699,10 @@ Status Code: 200
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-pass">updateBooking</h5>
-<span class='badge badge-success'>10.08.2026 11:58:05 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:06 am</span>
-<span class='badge badge-default'>00:00:01:430</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span class='badge badge-success'>12.30.2026 23:51:00</span>
+<span class='badge badge-danger'>12.30.2026 23:51:01</span>
+<span class='badge badge-default'>00:00:01:469</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
 <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
@@ -251,9 +1714,21 @@ Status Code: 200
   <tbody>
       <tr class="event-row">
         <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:06 am</td>
+        <td>23:51:01</td>
         <td>
           <b>Request / Response Details</b><br>REQUEST
+POST https://restful-booker.herokuapp.com/auth
+{"username":"admin","password":"password123"}
+
+REQUEST
+POST https://restful-booker.herokuapp.com/auth
+{"username":"admin","password":"password123"}
+
+REQUEST
+POST https://restful-booker.herokuapp.com/auth
+{"username":"admin","password":"password123"}
+
+REQUEST
 POST https://restful-booker.herokuapp.com/auth
 {"username":"admin","password":"password123"}
 
@@ -263,8 +1738,26 @@ Status Code: 200
     "token": "***"
 }
 
+RESPONSE
+Status Code: 200
+{
+    "token": "***"
+}
+
+RESPONSE
+Status Code: 200
+{
+    "token": "***"
+}
+
+RESPONSE
+Status Code: 200
+{
+    "token": "***"
+}
+
 REQUEST
-PUT https://restful-booker.herokuapp.com/booking/3662
+PUT https://restful-booker.herokuapp.com/booking/18
 {
     "firstname": "Rahul",
     "lastname": "Sharma",
@@ -277,6 +1770,93 @@ PUT https://restful-booker.herokuapp.com/booking/3662
     "additionalneeds": "Lunch"
 }
 
+
+REQUEST
+PUT https://restful-booker.herokuapp.com/booking/18
+{
+    "firstname": "Rahul",
+    "lastname": "Sharma",
+    "totalprice": 700,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-06",
+        "checkout": "2026-10-12"
+    },
+    "additionalneeds": "Lunch"
+}
+
+
+REQUEST
+PUT https://restful-booker.herokuapp.com/booking/18
+{
+    "firstname": "Rahul",
+    "lastname": "Sharma",
+    "totalprice": 700,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-06",
+        "checkout": "2026-10-12"
+    },
+    "additionalneeds": "Lunch"
+}
+
+
+REQUEST
+PUT https://restful-booker.herokuapp.com/booking/18
+{
+    "firstname": "Rahul",
+    "lastname": "Sharma",
+    "totalprice": 700,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-06",
+        "checkout": "2026-10-12"
+    },
+    "additionalneeds": "Lunch"
+}
+
+
+RESPONSE
+Status Code: 200
+{
+    "firstname": "Rahul",
+    "lastname": "Sharma",
+    "totalprice": 700,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-06",
+        "checkout": "2026-10-12"
+    },
+    "additionalneeds": "Lunch"
+}
+
+RESPONSE
+Status Code: 200
+{
+    "firstname": "Rahul",
+    "lastname": "Sharma",
+    "totalprice": 700,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-06",
+        "checkout": "2026-10-12"
+    },
+    "additionalneeds": "Lunch"
+}
+
+RESPONSE
+Status Code: 200
+{
+    "firstname": "Rahul",
+    "lastname": "Sharma",
+    "totalprice": 700,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-06",
+        "checkout": "2026-10-12"
+    },
+    "additionalneeds": "Lunch"
+}
 
 RESPONSE
 Status Code: 200
@@ -297,7 +1877,7 @@ Status Code: 200
       </tr>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:06 am</td>
+        <td>23:51:01</td>
         <td>
           Assertions Passed
         </td>
@@ -307,14 +1887,14 @@ Status Code: 200
 </div>
           </div>
         </li>
-        <li class="test-item"  status="pass" test-id="4"
+        <li class="test-item"  status="pass" test-id="17"
           author=""
           tag=""
           device="">
           <div class="test-detail">
             <p class="name">patchBooking</p>
             <p class="text-sm">
-              <span>11:58:06 am</span> / <span>00:00:01:435</span>
+              <span>23:51:01</span> / <span>00:00:01:439</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -323,10 +1903,10 @@ Status Code: 200
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-pass">patchBooking</h5>
-<span class='badge badge-success'>10.08.2026 11:58:06 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:08 am</span>
-<span class='badge badge-default'>00:00:01:435</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span class='badge badge-success'>12.30.2026 23:51:01</span>
+<span class='badge badge-danger'>12.30.2026 23:51:03</span>
+<span class='badge badge-default'>00:00:01:439</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
 <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
@@ -338,9 +1918,21 @@ Status Code: 200
   <tbody>
       <tr class="event-row">
         <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:08 am</td>
+        <td>23:51:03</td>
         <td>
           <b>Request / Response Details</b><br>REQUEST
+POST https://restful-booker.herokuapp.com/auth
+{"username":"admin","password":"password123"}
+
+REQUEST
+POST https://restful-booker.herokuapp.com/auth
+{"username":"admin","password":"password123"}
+
+REQUEST
+POST https://restful-booker.herokuapp.com/auth
+{"username":"admin","password":"password123"}
+
+REQUEST
 POST https://restful-booker.herokuapp.com/auth
 {"username":"admin","password":"password123"}
 
@@ -350,12 +1942,93 @@ Status Code: 200
     "token": "***"
 }
 
+RESPONSE
+Status Code: 200
+{
+    "token": "***"
+}
+
+RESPONSE
+Status Code: 200
+{
+    "token": "***"
+}
+
+RESPONSE
+Status Code: 200
+{
+    "token": "***"
+}
+
 REQUEST
-PATCH https://restful-booker.herokuapp.com/booking/3662
+PATCH https://restful-booker.herokuapp.com/booking/18
 {
     "firstname": "Amit"
 }
 
+
+REQUEST
+PATCH https://restful-booker.herokuapp.com/booking/18
+{
+    "firstname": "Amit"
+}
+
+
+REQUEST
+PATCH https://restful-booker.herokuapp.com/booking/18
+{
+    "firstname": "Amit"
+}
+
+
+REQUEST
+PATCH https://restful-booker.herokuapp.com/booking/18
+{
+    "firstname": "Amit"
+}
+
+
+RESPONSE
+Status Code: 200
+{
+    "firstname": "Amit",
+    "lastname": "Sharma",
+    "totalprice": 700,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-06",
+        "checkout": "2026-10-12"
+    },
+    "additionalneeds": "Lunch"
+}
+
+RESPONSE
+Status Code: 200
+{
+    "firstname": "Amit",
+    "lastname": "Sharma",
+    "totalprice": 700,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-06",
+        "checkout": "2026-10-12"
+    },
+    "additionalneeds": "Lunch"
+}
+
+RESPONSE
+Status Code: 200
+{
+    "firstname": "Amit",
+    "lastname": "Sharma",
+    "totalprice": 700,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-10-06",
+        "checkout": "2026-10-12"
+    },
+    "additionalneeds": "Lunch"
+}
 
 RESPONSE
 Status Code: 200
@@ -376,1545 +2049,7 @@ Status Code: 200
       </tr>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:08 am</td>
-        <td>
-          Assertions Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="5"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">deleteBooking</p>
-            <p class="text-sm">
-              <span>11:58:08 am</span> / <span>00:00:02:393</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">deleteBooking</h5>
-<span class='badge badge-success'>10.08.2026 11:58:08 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:10 am</span>
-<span class='badge badge-default'>00:00:02:393</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:10 am</td>
-        <td>
-          <b>Request / Response Details</b><br>REQUEST
-POST https://restful-booker.herokuapp.com/auth
-{"username":"admin","password":"password123"}
-
-RESPONSE
-Status Code: 200
-{
-    "token": "***"
-}
-
-REQUEST
-DELETE https://restful-booker.herokuapp.com/booking/3662
-
-
-RESPONSE
-Status Code: 201
-Created
-
-REQUEST
-GET https://restful-booker.herokuapp.com/booking/3662
-
-
-RESPONSE
-Status Code: 404
-Not Found
-
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:10 am</td>
-        <td>
-          Assertions Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="6"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">checkToken</p>
-            <p class="text-sm">
-              <span>11:58:10 am</span> / <span>00:00:00:845</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">checkToken</h5>
-<span class='badge badge-success'>10.08.2026 11:58:10 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:11 am</span>
-<span class='badge badge-default'>00:00:00:845</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:11 am</td>
-        <td>
-          <b>Request / Response Details</b><br>REQUEST
-POST https://restful-booker.herokuapp.com/auth
-{"username":"admin","password":"password123"}
-
-REQUEST
-POST https://restful-booker.herokuapp.com/auth
-{"username":"admin","password":"password123"}
-
-RESPONSE
-Status Code: 200
-{
-    "token": "***"
-}
-
-RESPONSE
-Status Code: 200
-{
-    "token": "***"
-}
-
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:11 am</td>
-        <td>
-          Assertions Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="7"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">checkHealth</p>
-            <p class="text-sm">
-              <span>11:58:11 am</span> / <span>00:00:00:713</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">checkHealth</h5>
-<span class='badge badge-success'>10.08.2026 11:58:11 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:12 am</span>
-<span class='badge badge-default'>00:00:00:713</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:12 am</td>
-        <td>
-          <b>Request / Response Details</b><br>REQUEST
-GET https://restful-booker.herokuapp.com/ping
-
-
-REQUEST
-GET https://restful-booker.herokuapp.com/ping
-
-
-REQUEST
-GET https://restful-booker.herokuapp.com/ping
-
-
-RESPONSE
-Status Code: 201
-Created
-
-RESPONSE
-Status Code: 201
-Created
-
-RESPONSE
-Status Code: 201
-Created
-
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:12 am</td>
-        <td>
-          Assertions Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="8"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">createBookingWithCheckoutBeforeCheckin</p>
-            <p class="text-sm">
-              <span>11:58:12 am</span> / <span>00:00:00:718</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">createBookingWithCheckoutBeforeCheckin</h5>
-<span class='badge badge-success'>10.08.2026 11:58:12 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:12 am</span>
-<span class='badge badge-default'>00:00:00:718</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:12 am</td>
-        <td>
-          <b>Request / Response Details</b><br>REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-10",
-        "checkout": "2026-10-05"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-10",
-        "checkout": "2026-10-05"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-10",
-        "checkout": "2026-10-05"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-10",
-        "checkout": "2026-10-05"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3738,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": 500,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-10",
-            "checkout": "2026-10-05"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3738,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": 500,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-10",
-            "checkout": "2026-10-05"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3738,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": 500,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-10",
-            "checkout": "2026-10-05"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3738,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": 500,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-10",
-            "checkout": "2026-10-05"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:12 am</td>
-        <td>
-          Assertions Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="9"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">createBookingWithEmptyPayload</p>
-            <p class="text-sm">
-              <span>11:58:12 am</span> / <span>00:00:00:671</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">createBookingWithEmptyPayload</h5>
-<span class='badge badge-success'>10.08.2026 11:58:12 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:13 am</span>
-<span class='badge badge-default'>00:00:00:671</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:13 am</td>
-        <td>
-          <b>Request / Response Details</b><br>REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{}
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{}
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{}
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{}
-
-RESPONSE
-Status Code: 500
-Internal Server Error
-
-RESPONSE
-Status Code: 500
-Internal Server Error
-
-RESPONSE
-Status Code: 500
-Internal Server Error
-
-RESPONSE
-Status Code: 500
-Internal Server Error
-
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:13 am</td>
-        <td>
-          Assertions Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="10"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">createBookingWithMalformedDate</p>
-            <p class="text-sm">
-              <span>11:58:13 am</span> / <span>00:00:00:704</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">createBookingWithMalformedDate</h5>
-<span class='badge badge-success'>10.08.2026 11:58:13 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:14 am</span>
-<span class='badge badge-default'>00:00:00:704</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:14 am</td>
-        <td>
-          <b>Request / Response Details</b><br>REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-99-99",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-99-99",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-99-99",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-99-99",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3751,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": 500,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "0NaN-aN-aN",
-            "checkout": "2026-10-10"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3751,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": 500,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "0NaN-aN-aN",
-            "checkout": "2026-10-10"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3751,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": 500,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "0NaN-aN-aN",
-            "checkout": "2026-10-10"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3751,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": 500,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "0NaN-aN-aN",
-            "checkout": "2026-10-10"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:14 am</td>
-        <td>
-          Assertions Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="11"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">createBookingWithNegativePrice</p>
-            <p class="text-sm">
-              <span>11:58:14 am</span> / <span>00:00:00:668</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">createBookingWithNegativePrice</h5>
-<span class='badge badge-success'>10.08.2026 11:58:14 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:14 am</span>
-<span class='badge badge-default'>00:00:00:668</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:14 am</td>
-        <td>
-          <b>Request / Response Details</b><br>REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": -500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": -500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": -500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": -500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3756,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": -500,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-05",
-            "checkout": "2026-10-10"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3756,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": -500,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-05",
-            "checkout": "2026-10-10"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3756,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": -500,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-05",
-            "checkout": "2026-10-10"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3756,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": -500,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-05",
-            "checkout": "2026-10-10"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:14 am</td>
-        <td>
-          Assertions Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="12"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">createBookingWithWrongDataType</p>
-            <p class="text-sm">
-              <span>11:58:14 am</span> / <span>00:00:00:681</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">createBookingWithWrongDataType</h5>
-<span class='badge badge-success'>10.08.2026 11:58:14 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:15 am</span>
-<span class='badge badge-default'>00:00:00:681</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:15 am</td>
-        <td>
-          <b>Request / Response Details</b><br>REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": "five hundred",
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": "five hundred",
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": "five hundred",
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": "five hundred",
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
-}
-
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3763,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": null,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-05",
-            "checkout": "2026-10-10"
-        }
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3763,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": null,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-05",
-            "checkout": "2026-10-10"
-        }
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3763,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": null,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-05",
-            "checkout": "2026-10-10"
-        }
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3763,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": null,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-05",
-            "checkout": "2026-10-10"
-        }
-    }
-}
-
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:15 am</td>
-        <td>
-          Assertions Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="13"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">createBookingWithZeroPrice</p>
-            <p class="text-sm">
-              <span>11:58:15 am</span> / <span>00:00:00:715</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">createBookingWithZeroPrice</h5>
-<span class='badge badge-success'>10.08.2026 11:58:15 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:16 am</span>
-<span class='badge badge-default'>00:00:00:715</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:16 am</td>
-        <td>
-          <b>Request / Response Details</b><br>REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": 0,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": 0,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": 0,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "firstname": "Deepanshu",
-    "lastname": "Sharma",
-    "totalprice": 0,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3769,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": 0,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-05",
-            "checkout": "2026-10-10"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3769,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": 0,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-05",
-            "checkout": "2026-10-10"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3769,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": 0,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-05",
-            "checkout": "2026-10-10"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-RESPONSE
-Status Code: 200
-{
-    "bookingid": 3769,
-    "booking": {
-        "firstname": "Deepanshu",
-        "lastname": "Sharma",
-        "totalprice": 0,
-        "depositpaid": true,
-        "bookingdates": {
-            "checkin": "2026-10-05",
-            "checkout": "2026-10-10"
-        },
-        "additionalneeds": "Breakfast"
-    }
-}
-
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:16 am</td>
-        <td>
-          Assertions Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="14"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">createBookingWithoutFirstname</p>
-            <p class="text-sm">
-              <span>11:58:16 am</span> / <span>00:00:00:676</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">createBookingWithoutFirstname</h5>
-<span class='badge badge-success'>10.08.2026 11:58:16 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:16 am</span>
-<span class='badge badge-default'>00:00:00:676</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:16 am</td>
-        <td>
-          <b>Request / Response Details</b><br>REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "lastname": "Sharma",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "lastname": "Sharma",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "lastname": "Sharma",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-REQUEST
-POST https://restful-booker.herokuapp.com/booking
-{
-    "lastname": "Sharma",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    },
-    "additionalneeds": "Breakfast"
-}
-
-
-RESPONSE
-Status Code: 500
-Internal Server Error
-
-RESPONSE
-Status Code: 500
-Internal Server Error
-
-RESPONSE
-Status Code: 500
-Internal Server Error
-
-RESPONSE
-Status Code: 500
-Internal Server Error
-
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:16 am</td>
-        <td>
-          Assertions Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="15"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">deleteWithoutToken</p>
-            <p class="text-sm">
-              <span>11:58:16 am</span> / <span>00:00:00:710</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">deleteWithoutToken</h5>
-<span class='badge badge-success'>10.08.2026 11:58:16 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:17 am</span>
-<span class='badge badge-default'>00:00:00:710</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:17 am</td>
-        <td>
-          <b>Request / Response Details</b><br>REQUEST
-DELETE https://restful-booker.herokuapp.com/booking/1
-
-
-REQUEST
-DELETE https://restful-booker.herokuapp.com/booking/1
-
-
-REQUEST
-DELETE https://restful-booker.herokuapp.com/booking/1
-
-
-REQUEST
-DELETE https://restful-booker.herokuapp.com/booking/1
-
-
-RESPONSE
-Status Code: 403
-Forbidden
-
-RESPONSE
-Status Code: 403
-Forbidden
-
-RESPONSE
-Status Code: 403
-Forbidden
-
-RESPONSE
-Status Code: 403
-Forbidden
-
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:17 am</td>
-        <td>
-          Assertions Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="16"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">getNonExistentBooking</p>
-            <p class="text-sm">
-              <span>11:58:17 am</span> / <span>00:00:00:683</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">getNonExistentBooking</h5>
-<span class='badge badge-success'>10.08.2026 11:58:17 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:18 am</span>
-<span class='badge badge-default'>00:00:00:683</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:18 am</td>
-        <td>
-          <b>Request / Response Details</b><br>REQUEST
-GET https://restful-booker.herokuapp.com/booking/999999
-
-
-REQUEST
-GET https://restful-booker.herokuapp.com/booking/999999
-
-
-REQUEST
-GET https://restful-booker.herokuapp.com/booking/999999
-
-
-REQUEST
-GET https://restful-booker.herokuapp.com/booking/999999
-
-
-RESPONSE
-Status Code: 404
-Not Found
-
-RESPONSE
-Status Code: 404
-Not Found
-
-RESPONSE
-Status Code: 404
-Not Found
-
-RESPONSE
-Status Code: 404
-Not Found
-
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:18 am</td>
-        <td>
-          Assertions Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="17"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">patchWithoutToken</p>
-            <p class="text-sm">
-              <span>11:58:18 am</span> / <span>00:00:00:694</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">patchWithoutToken</h5>
-<span class='badge badge-success'>10.08.2026 11:58:18 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:19 am</span>
-<span class='badge badge-default'>00:00:00:694</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:19 am</td>
-        <td>
-          <b>Request / Response Details</b><br>REQUEST
-PATCH https://restful-booker.herokuapp.com/booking/1
-{
-    "firstname": "Test"
-}
-
-
-REQUEST
-PATCH https://restful-booker.herokuapp.com/booking/1
-{
-    "firstname": "Test"
-}
-
-
-REQUEST
-PATCH https://restful-booker.herokuapp.com/booking/1
-{
-    "firstname": "Test"
-}
-
-
-REQUEST
-PATCH https://restful-booker.herokuapp.com/booking/1
-{
-    "firstname": "Test"
-}
-
-
-RESPONSE
-Status Code: 403
-Forbidden
-
-RESPONSE
-Status Code: 403
-Forbidden
-
-RESPONSE
-Status Code: 403
-Forbidden
-
-RESPONSE
-Status Code: 403
-Forbidden
-
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:19 am</td>
+        <td>23:51:03</td>
         <td>
           Assertions Passed
         </td>
@@ -1929,9 +2064,9 @@ Forbidden
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">updateWithInvalidToken</p>
+            <p class="name">deleteBooking</p>
             <p class="text-sm">
-              <span>11:58:19 am</span> / <span>00:00:00:708</span>
+              <span>23:51:03</span> / <span>00:00:02:096</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -1939,10 +2074,10 @@ Forbidden
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">updateWithInvalidToken</h5>
-<span class='badge badge-success'>10.08.2026 11:58:19 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:19 am</span>
-<span class='badge badge-default'>00:00:00:708</span>
+<h5 class="test-status text-pass">deleteBooking</h5>
+<span class='badge badge-success'>12.30.2026 23:51:03</span>
+<span class='badge badge-danger'>12.30.2026 23:51:05</span>
+<span class='badge badge-default'>00:00:02:096</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=18</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -1955,104 +2090,118 @@ Forbidden
   <tbody>
       <tr class="event-row">
         <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:19 am</td>
+        <td>23:51:05</td>
         <td>
           <b>Request / Response Details</b><br>REQUEST
-PUT https://restful-booker.herokuapp.com/booking/1
+POST https://restful-booker.herokuapp.com/auth
+{"username":"admin","password":"password123"}
+
+REQUEST
+POST https://restful-booker.herokuapp.com/auth
+{"username":"admin","password":"password123"}
+
+REQUEST
+POST https://restful-booker.herokuapp.com/auth
+{"username":"admin","password":"password123"}
+
+REQUEST
+POST https://restful-booker.herokuapp.com/auth
+{"username":"admin","password":"password123"}
+
+RESPONSE
+Status Code: 200
 {
-    "firstname": "Test",
-    "lastname": "User",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
+    "token": "***"
 }
+
+RESPONSE
+Status Code: 200
+{
+    "token": "***"
+}
+
+RESPONSE
+Status Code: 200
+{
+    "token": "***"
+}
+
+RESPONSE
+Status Code: 200
+{
+    "token": "***"
+}
+
+REQUEST
+DELETE https://restful-booker.herokuapp.com/booking/18
 
 
 REQUEST
-PUT https://restful-booker.herokuapp.com/booking/1
-{
-    "firstname": "Test",
-    "lastname": "User",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
-}
+DELETE https://restful-booker.herokuapp.com/booking/18
 
 
 REQUEST
-PUT https://restful-booker.herokuapp.com/booking/1
-{
-    "firstname": "Test",
-    "lastname": "User",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
-}
+DELETE https://restful-booker.herokuapp.com/booking/18
 
 
 REQUEST
-PUT https://restful-booker.herokuapp.com/booking/1
-{
-    "firstname": "Test",
-    "lastname": "User",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
-}
+DELETE https://restful-booker.herokuapp.com/booking/18
+
+
+RESPONSE
+Status Code: 201
+Created
+
+RESPONSE
+Status Code: 201
+Created
+
+RESPONSE
+Status Code: 201
+Created
+
+RESPONSE
+Status Code: 201
+Created
+
+REQUEST
+GET https://restful-booker.herokuapp.com/booking/18
 
 
 REQUEST
-PUT https://restful-booker.herokuapp.com/booking/1
-{
-    "firstname": "Test",
-    "lastname": "User",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
-}
+GET https://restful-booker.herokuapp.com/booking/18
+
+
+REQUEST
+GET https://restful-booker.herokuapp.com/booking/18
+
+
+REQUEST
+GET https://restful-booker.herokuapp.com/booking/18
 
 
 RESPONSE
-Status Code: 403
-Forbidden
+Status Code: 404
+Not Found
 
 RESPONSE
-Status Code: 403
-Forbidden
+Status Code: 404
+Not Found
 
 RESPONSE
-Status Code: 403
-Forbidden
+Status Code: 404
+Not Found
 
 RESPONSE
-Status Code: 403
-Forbidden
-
-RESPONSE
-Status Code: 403
-Forbidden
+Status Code: 404
+Not Found
 
 
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:19 am</td>
+        <td>23:51:05</td>
         <td>
           Assertions Passed
         </td>
@@ -2067,9 +2216,9 @@ Forbidden
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">updateWithoutToken</p>
+            <p class="name">checkHealth</p>
             <p class="text-sm">
-              <span>11:58:19 am</span> / <span>00:00:00:981</span>
+              <span>23:51:05</span> / <span>00:00:00:664</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -2077,10 +2226,10 @@ Forbidden
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">updateWithoutToken</h5>
-<span class='badge badge-success'>10.08.2026 11:58:19 am</span>
-<span class='badge badge-danger'>10.08.2026 11:58:20 am</span>
-<span class='badge badge-default'>00:00:00:981</span>
+<h5 class="test-status text-pass">checkHealth</h5>
+<span class='badge badge-success'>12.30.2026 23:51:05</span>
+<span class='badge badge-danger'>12.30.2026 23:51:05</span>
+<span class='badge badge-default'>00:00:00:664</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -2093,104 +2242,54 @@ Forbidden
   <tbody>
       <tr class="event-row">
         <td><span class="badge log info-bg">Info</span></td>
-        <td>11:58:20 am</td>
+        <td>23:51:05</td>
         <td>
           <b>Request / Response Details</b><br>REQUEST
-PUT https://restful-booker.herokuapp.com/booking/1
-{
-    "firstname": "Test",
-    "lastname": "User",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
-}
+GET https://restful-booker.herokuapp.com/ping
 
 
 REQUEST
-PUT https://restful-booker.herokuapp.com/booking/1
-{
-    "firstname": "Test",
-    "lastname": "User",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
-}
+GET https://restful-booker.herokuapp.com/ping
 
 
 REQUEST
-PUT https://restful-booker.herokuapp.com/booking/1
-{
-    "firstname": "Test",
-    "lastname": "User",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
-}
+GET https://restful-booker.herokuapp.com/ping
 
 
 REQUEST
-PUT https://restful-booker.herokuapp.com/booking/1
-{
-    "firstname": "Test",
-    "lastname": "User",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
-}
+GET https://restful-booker.herokuapp.com/ping
 
 
 REQUEST
-PUT https://restful-booker.herokuapp.com/booking/1
-{
-    "firstname": "Test",
-    "lastname": "User",
-    "totalprice": 500,
-    "depositpaid": true,
-    "bookingdates": {
-        "checkin": "2026-10-05",
-        "checkout": "2026-10-10"
-    }
-}
+GET https://restful-booker.herokuapp.com/ping
 
 
 RESPONSE
-Status Code: 403
-Forbidden
+Status Code: 201
+Created
 
 RESPONSE
-Status Code: 403
-Forbidden
+Status Code: 201
+Created
 
 RESPONSE
-Status Code: 403
-Forbidden
+Status Code: 201
+Created
 
 RESPONSE
-Status Code: 403
-Forbidden
+Status Code: 201
+Created
 
 RESPONSE
-Status Code: 403
-Forbidden
+Status Code: 201
+Created
 
 
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:58:20 am</td>
+        <td>23:51:05</td>
         <td>
           Assertions Passed
         </td>
@@ -2214,13 +2313,13 @@ Forbidden
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Started</p>
-<h3>Oct 8, 2026 11:58:01 am</h3>
+<h3>Dec 30, 2026 11:50:37 pm</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Ended</p>
-<h3>Oct 8, 2026 11:58:20 am</h3>
+<h3>Dec 30, 2026 11:51:06 pm</h3>
 </div></div>
 </div>
 <div class="col-md-3">
@@ -2290,7 +2389,7 @@ Forbidden
 </div></div>
 <script>
 var timeline = {
-"createBooking":3.014,"getBooking":0.767,"updateBooking":1.43,"patchBooking":1.435,"deleteBooking":2.393,"checkToken":0.845,"checkHealth":0.713,"createBookingWithCheckoutBeforeCheckin":0.718,"createBookingWithEmptyPayload":0.671,"createBookingWithMalformedDate":0.704,"createBookingWithNegativePrice":0.668,"createBookingWithWrongDataType":0.681,"createBookingWithZeroPrice":0.715,"createBookingWithoutFirstname":0.676,"deleteWithoutToken":0.71,"getNonExistentBooking":0.683,"patchWithoutToken":0.694,"updateWithInvalidToken":0.708,"updateWithoutToken":0.981
+"updateWithInvalidToken":4.203,"updateWithoutToken":0.744,"checkToken":1.958,"createBookingWithCheckoutBeforeCheckin":0.712,"createBookingWithEmptyPayload":0.808,"createBookingWithMalformedDate":0.744,"createBookingWithNegativePrice":0.747,"createBookingWithWrongDataType":0.757,"createBookingWithZeroPrice":0.734,"createBookingWithoutFirstname":0.702,"deleteWithoutToken":0.701,"getNonExistentBooking":0.738,"patchWithoutToken":0.695,"createBooking":7.292,"getBooking":0.789,"updateBooking":1.469,"patchBooking":1.439,"deleteBooking":2.096,"checkHealth":0.664
 };
 </script>
 <div class="row">

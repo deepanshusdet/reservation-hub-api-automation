@@ -2,112 +2,112 @@
 <testng-results ignored="0" total="19" passed="19" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-10-08T11:58:01 IST" name="Default suite" finished-at="2026-10-08T11:58:20 IST" duration-ms="19671">
+  <suite started-at="2026-12-30T23:47:05 IST" name="Default suite" finished-at="2026-12-30T23:47:31 IST" duration-ms="25720">
     <groups>
     </groups>
-    <test started-at="2026-10-08T11:58:01 IST" name="Default test" finished-at="2026-10-08T11:58:20 IST" duration-ms="19671">
+    <test started-at="2026-12-30T23:47:05 IST" name="Default test" finished-at="2026-12-30T23:47:31 IST" duration-ms="25720">
       <class name="tests.BookingTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.BookingTest@3cd3e762]" started-at="2026-10-08T11:58:01 IST" name="setup" finished-at="2026-10-08T11:58:01 IST" duration-ms="254" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.BookingTest@3cd3e762]" started-at="2026-12-30T23:47:06 IST" name="setup" finished-at="2026-12-30T23:47:06 IST" duration-ms="968" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createBooking()[pri:0, instance:tests.BookingTest@3cd3e762]" started-at="2026-10-08T11:58:01 IST" name="createBooking" finished-at="2026-10-08T11:58:04 IST" duration-ms="3169" status="PASS">
+        <test-method signature="createBooking()[pri:0, instance:tests.BookingTest@3cd3e762]" started-at="2026-12-30T23:47:06 IST" name="createBooking" finished-at="2026-12-30T23:47:15 IST" duration-ms="8364" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createBooking -->
-        <test-method signature="getBooking()[pri:0, instance:tests.BookingTest@3cd3e762]" started-at="2026-10-08T11:58:04 IST" name="getBooking" finished-at="2026-10-08T11:58:05 IST" depends-on-methods="tests.BookingTest.createBooking" duration-ms="766" status="PASS">
+        <test-method signature="getBooking()[pri:0, instance:tests.BookingTest@3cd3e762]" started-at="2026-12-30T23:47:15 IST" name="getBooking" finished-at="2026-12-30T23:47:16 IST" depends-on-methods="tests.BookingTest.createBooking" duration-ms="936" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- getBooking -->
-        <test-method signature="updateBooking()[pri:0, instance:tests.BookingTest@3cd3e762]" started-at="2026-10-08T11:58:05 IST" name="updateBooking" finished-at="2026-10-08T11:58:06 IST" depends-on-methods="tests.BookingTest.getBooking" duration-ms="1431" status="PASS">
+        <test-method signature="updateBooking()[pri:0, instance:tests.BookingTest@3cd3e762]" started-at="2026-12-30T23:47:16 IST" name="updateBooking" finished-at="2026-12-30T23:47:17 IST" depends-on-methods="tests.BookingTest.getBooking" duration-ms="1545" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- updateBooking -->
-        <test-method signature="patchBooking()[pri:0, instance:tests.BookingTest@3cd3e762]" started-at="2026-10-08T11:58:06 IST" name="patchBooking" finished-at="2026-10-08T11:58:08 IST" depends-on-methods="tests.BookingTest.updateBooking" duration-ms="1434" status="PASS">
+        <test-method signature="patchBooking()[pri:0, instance:tests.BookingTest@3cd3e762]" started-at="2026-12-30T23:47:17 IST" name="patchBooking" finished-at="2026-12-30T23:47:19 IST" depends-on-methods="tests.BookingTest.updateBooking" duration-ms="1415" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- patchBooking -->
-        <test-method signature="deleteBooking()[pri:0, instance:tests.BookingTest@3cd3e762]" started-at="2026-10-08T11:58:08 IST" name="deleteBooking" finished-at="2026-10-08T11:58:10 IST" depends-on-methods="tests.BookingTest.patchBooking" duration-ms="2392" status="PASS">
+        <test-method signature="deleteBooking()[pri:0, instance:tests.BookingTest@3cd3e762]" started-at="2026-12-30T23:47:19 IST" name="deleteBooking" finished-at="2026-12-30T23:47:21 IST" depends-on-methods="tests.BookingTest.patchBooking" duration-ms="2194" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteBooking -->
       </class> <!-- tests.BookingTest -->
       <class name="tests.HealthTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.HealthTest@1a677343]" started-at="2026-10-08T11:58:11 IST" name="setup" finished-at="2026-10-08T11:58:11 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.HealthTest@1a677343]" started-at="2026-12-30T23:47:22 IST" name="setup" finished-at="2026-12-30T23:47:22 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="checkHealth()[pri:0, instance:tests.HealthTest@1a677343]" started-at="2026-10-08T11:58:11 IST" name="checkHealth" finished-at="2026-10-08T11:58:12 IST" duration-ms="711" status="PASS">
+        <test-method signature="checkHealth()[pri:0, instance:tests.HealthTest@1a677343]" started-at="2026-12-30T23:47:22 IST" name="checkHealth" finished-at="2026-12-30T23:47:22 IST" duration-ms="720" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- checkHealth -->
       </class> <!-- tests.HealthTest -->
       <class name="tests.AuthTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTest@6ed3ccb2]" started-at="2026-10-08T11:58:10 IST" name="setup" finished-at="2026-10-08T11:58:10 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTest@6ed3ccb2]" started-at="2026-12-30T23:47:21 IST" name="setup" finished-at="2026-12-30T23:47:21 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="checkToken()[pri:0, instance:tests.AuthTest@6ed3ccb2]" started-at="2026-10-08T11:58:10 IST" name="checkToken" finished-at="2026-10-08T11:58:11 IST" duration-ms="845" status="PASS">
+        <test-method signature="checkToken()[pri:0, instance:tests.AuthTest@6ed3ccb2]" started-at="2026-12-30T23:47:21 IST" name="checkToken" finished-at="2026-12-30T23:47:22 IST" duration-ms="689" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- checkToken -->
       </class> <!-- tests.AuthTest -->
       <class name="tests.BookingNegativeTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-10-08T11:58:12 IST" name="setup" finished-at="2026-10-08T11:58:12 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-12-30T23:47:22 IST" name="setup" finished-at="2026-12-30T23:47:22 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createBookingWithCheckoutBeforeCheckin()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-10-08T11:58:12 IST" name="createBookingWithCheckoutBeforeCheckin" finished-at="2026-10-08T11:58:12 IST" duration-ms="716" status="PASS">
+        <test-method signature="createBookingWithCheckoutBeforeCheckin()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-12-30T23:47:22 IST" name="createBookingWithCheckoutBeforeCheckin" finished-at="2026-12-30T23:47:23 IST" duration-ms="695" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createBookingWithCheckoutBeforeCheckin -->
-        <test-method signature="createBookingWithEmptyPayload()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-10-08T11:58:12 IST" name="createBookingWithEmptyPayload" finished-at="2026-10-08T11:58:13 IST" duration-ms="670" status="PASS">
+        <test-method signature="createBookingWithEmptyPayload()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-12-30T23:47:23 IST" name="createBookingWithEmptyPayload" finished-at="2026-12-30T23:47:24 IST" duration-ms="688" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createBookingWithEmptyPayload -->
-        <test-method signature="createBookingWithMalformedDate()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-10-08T11:58:13 IST" name="createBookingWithMalformedDate" finished-at="2026-10-08T11:58:14 IST" duration-ms="703" status="PASS">
+        <test-method signature="createBookingWithMalformedDate()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-12-30T23:47:24 IST" name="createBookingWithMalformedDate" finished-at="2026-12-30T23:47:25 IST" duration-ms="752" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createBookingWithMalformedDate -->
-        <test-method signature="createBookingWithNegativePrice()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-10-08T11:58:14 IST" name="createBookingWithNegativePrice" finished-at="2026-10-08T11:58:14 IST" duration-ms="668" status="PASS">
+        <test-method signature="createBookingWithNegativePrice()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-12-30T23:47:25 IST" name="createBookingWithNegativePrice" finished-at="2026-12-30T23:47:25 IST" duration-ms="767" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createBookingWithNegativePrice -->
-        <test-method signature="createBookingWithWrongDataType()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-10-08T11:58:14 IST" name="createBookingWithWrongDataType" finished-at="2026-10-08T11:58:15 IST" duration-ms="680" status="PASS">
+        <test-method signature="createBookingWithWrongDataType()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-12-30T23:47:25 IST" name="createBookingWithWrongDataType" finished-at="2026-12-30T23:47:26 IST" duration-ms="707" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createBookingWithWrongDataType -->
-        <test-method signature="createBookingWithZeroPrice()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-10-08T11:58:15 IST" name="createBookingWithZeroPrice" finished-at="2026-10-08T11:58:16 IST" duration-ms="713" status="PASS">
+        <test-method signature="createBookingWithZeroPrice()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-12-30T23:47:26 IST" name="createBookingWithZeroPrice" finished-at="2026-12-30T23:47:27 IST" duration-ms="745" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createBookingWithZeroPrice -->
-        <test-method signature="createBookingWithoutFirstname()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-10-08T11:58:16 IST" name="createBookingWithoutFirstname" finished-at="2026-10-08T11:58:16 IST" duration-ms="675" status="PASS">
+        <test-method signature="createBookingWithoutFirstname()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-12-30T23:47:27 IST" name="createBookingWithoutFirstname" finished-at="2026-12-30T23:47:28 IST" duration-ms="738" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createBookingWithoutFirstname -->
-        <test-method signature="deleteWithoutToken()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-10-08T11:58:16 IST" name="deleteWithoutToken" finished-at="2026-10-08T11:58:17 IST" duration-ms="709" status="PASS">
+        <test-method signature="deleteWithoutToken()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-12-30T23:47:28 IST" name="deleteWithoutToken" finished-at="2026-12-30T23:47:28 IST" duration-ms="681" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteWithoutToken -->
-        <test-method signature="getNonExistentBooking()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-10-08T11:58:17 IST" name="getNonExistentBooking" finished-at="2026-10-08T11:58:18 IST" duration-ms="682" status="PASS">
+        <test-method signature="getNonExistentBooking()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-12-30T23:47:28 IST" name="getNonExistentBooking" finished-at="2026-12-30T23:47:29 IST" duration-ms="731" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- getNonExistentBooking -->
-        <test-method signature="patchWithoutToken()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-10-08T11:58:18 IST" name="patchWithoutToken" finished-at="2026-10-08T11:58:19 IST" duration-ms="693" status="PASS">
+        <test-method signature="patchWithoutToken()[pri:0, instance:tests.BookingNegativeTest@15de0b3c]" started-at="2026-12-30T23:47:29 IST" name="patchWithoutToken" finished-at="2026-12-30T23:47:30 IST" duration-ms="688" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- patchWithoutToken -->
       </class> <!-- tests.BookingNegativeTest -->
       <class name="tests.AuthNegativeTest">
-        <test-method signature="updateWithInvalidToken()[pri:0, instance:tests.AuthNegativeTest@489115ef]" started-at="2026-10-08T11:58:19 IST" name="updateWithInvalidToken" finished-at="2026-10-08T11:58:19 IST" duration-ms="707" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- updateWithInvalidToken -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthNegativeTest@489115ef]" started-at="2026-10-08T11:58:19 IST" name="setup" finished-at="2026-10-08T11:58:19 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthNegativeTest@489115ef]" started-at="2026-12-30T23:47:30 IST" name="setup" finished-at="2026-12-30T23:47:30 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="updateWithoutToken()[pri:0, instance:tests.AuthNegativeTest@489115ef]" started-at="2026-10-08T11:58:19 IST" name="updateWithoutToken" finished-at="2026-10-08T11:58:20 IST" duration-ms="980" status="PASS">
+        <test-method signature="updateWithInvalidToken()[pri:0, instance:tests.AuthNegativeTest@489115ef]" started-at="2026-12-30T23:47:30 IST" name="updateWithInvalidToken" finished-at="2026-12-30T23:47:30 IST" duration-ms="727" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateWithInvalidToken -->
+        <test-method signature="updateWithoutToken()[pri:0, instance:tests.AuthNegativeTest@489115ef]" started-at="2026-12-30T23:47:30 IST" name="updateWithoutToken" finished-at="2026-12-30T23:47:31 IST" duration-ms="681" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- updateWithoutToken -->
