@@ -20,7 +20,7 @@ public class BookingTest extends BaseTest {
 	            {
 	                "firstname": "Deepanshu",
 	                "lastname": "Sharma",
-	                "totalprice": 500,
+	                "totalprice": 300,
 	                "depositpaid": true,
 	                "bookingdates": {
 	                    "checkin": "2026-10-05",
