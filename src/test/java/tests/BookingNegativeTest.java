@@ -41,8 +41,8 @@ public class BookingNegativeTest extends BaseTest {
 
 		String body = """
 				{
-				    "firstname": "Deepanshu",
-				    "lastname": "Sharma",
+				    "firstname": "Ritu",
+				    "lastname": "Haldkar",
 				    "totalprice": -500,
 				    "depositpaid": true,
 				    "bookingdates": {
